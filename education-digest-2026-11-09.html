@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Education News Roundup — Monday 9 November 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Oswald:wght@500;600;700&family=PT+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; border-radius: 0 !important; box-shadow: none !important; }
+:root { --page-bg: #d9d4c2; --ink: #0d0d0a; --ink-3: #4a463c; color-scheme: light; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --page-bg: #15140f; --ink: #ece8de; --ink-3: #b0ab99; }
+}
+:root[data-theme="dark"] { --page-bg: #15140f; --ink: #ece8de; --ink-3: #b0ab99; }
+
+body { background: var(--page-bg); font-family: 'PT Serif', Georgia, serif; padding: 24px 12px 80px; }
+
+.np {
+  max-width: 980px; margin: 0 auto; color: var(--ink);
+  background: #f0ecdf;
+  background-image: radial-gradient(rgba(0,0,0,0.05) 0.6px, transparent 0.6px);
+  background-size: 2.4px 2.4px;
+  border: 1px solid var(--ink);
+}
+.np-masthead { padding: 16px 20px 0; text-align: center; }
+.np-emblem { display: block; margin: 0 auto 4px; }
+.np-h1 {
+  font-family: 'Playfair Display', serif; font-weight: 900; font-size: 64px; line-height: 0.92;
+  letter-spacing: -0.02em; text-transform: uppercase; margin: 6px 0 2px;
+}
+.np-rule-heavy { height: 7px; background: var(--ink); margin: 4px 0 0; }
+.np-rule-thin  { height: 1px; background: var(--ink); margin: 2px 0 0; }
+.np-dateline {
+  font-family: 'Oswald', sans-serif; font-size: 11px; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase;
+  color: var(--ink-3); padding: 6px 20px 8px; border-bottom: 3px solid var(--ink); text-align: center;
+}
+.np-body { padding: 0 20px 24px; }
+
+.np-country {
+  font-family: 'Playfair Display', serif; font-weight: 900; font-size: 34px; text-transform: uppercase;
+  letter-spacing: -0.01em; line-height: 1; border-bottom: 3px solid var(--ink); padding: 10px 0 6px; margin-bottom: 12px;
+  break-after: avoid; break-inside: avoid;
+}
+.np-divider { height: 1px; background: var(--ink-3); opacity: 0.4; margin: 36px 0 4px; }
+.np-empty { font-family: 'Oswald', sans-serif; font-size: 13px; color: var(--ink-3); font-style: italic; padding: 12px 0; }
+
+/* Continuous flow section: real 2-column newsprint text */
+.np-columns { columns: 2; column-gap: 20px; column-rule: 1px solid var(--ink); }
+.np-card { break-inside: avoid; margin-bottom: 14px; padding-bottom: 12px; border-bottom: 1px solid #a89f88; }
+
+/* Lead country's featured card — float, NOT grid, so long excerpts wrap
+   around the image then continue full-width instead of leaving a gap */
+.np-card--media { margin-bottom: 20px; padding-bottom: 16px; border-bottom: 1px solid #a89f88; break-inside: avoid; }
+.np-card--media::after { content: ''; display: table; clear: both; }
+.np-card-media { float: left; width: 260px; margin-right: 22px; margin-bottom: 10px; }
+.np-card-media .np-photo-slot { margin-bottom: 0; }
+
+.np-kicker { font-family: 'Oswald', sans-serif; font-size: 9.5px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 2px; }
+.np-hed { font-family: 'PT Serif', Georgia, serif; font-size: 17.5px; font-weight: 700; line-height: 1.15; letter-spacing: -0.01em; margin-bottom: 3px; }
+.np-hed a { color: var(--ink); text-decoration: none; }
+.np-byline { font-family: 'Oswald', sans-serif; font-size: 9.5px; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 5px; }
+.np-excerpt { font-family: 'PT Serif', Georgia, serif; font-size: 12.5px; line-height: 1.42; text-align: justify; hyphens: auto; color: #1c1a14; }
+.np-excerpt p { margin-bottom: 4px; }
+.np-read-link { font-family: 'Oswald', sans-serif; font-size: 11px; }
+.np-read-link a { color: var(--ink); text-decoration: underline; }
+
+.np-photo-slot {
+  width: 100%; aspect-ratio: 16/10; margin-bottom: 8px; position: relative; overflow: hidden;
+  background: #e4dfcd; border: 1.5px solid var(--ink); display: flex; align-items: center; justify-content: center;
+}
+.np-photo-slot svg { width: 82%; height: 82%; }
+.np-photo-slot::after {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background-image: radial-gradient(circle, var(--ink) 0.6px, transparent 0.6px);
+  background-size: 3.2px 3.2px; opacity: 0.28; mix-blend-mode: multiply;
+}
+
+.np-tags { margin-bottom: 6px; }
+.np-tag {
+  display: inline-block; font-family: 'Oswald', sans-serif; font-size: 9px; font-weight: 700;
+  letter-spacing: 0.08em; text-transform: uppercase; padding: 2px 6px; border: 1px solid currentColor;
+  margin-right: 5px;
+}
+
+.np-footer {
+  font-family: 'Oswald', sans-serif; font-size: 10.5px; color: var(--ink-3); text-align: center;
+  padding: 22px 20px; border-top: 3px double var(--ink); line-height: 1.9;
+}
+.np-footer strong { color: var(--ink); font-family: 'Playfair Display', serif; font-size: 13px; text-transform: uppercase; letter-spacing: 0.04em; }
+.np-footer .np-tag-legend { font-family: 'Oswald', sans-serif; font-size: 10.5px; text-transform: none; letter-spacing: 0.04em; }
+
+@media (max-width: 620px) {
+  .np-columns { columns: 1; }
+  .np-card-media { float: none; width: 100%; margin-right: 0; }
+  .np-h1 { font-size: 38px; }
+}
+</style>
+</head>
+<body>
+
+<div class="np">
+  <div class="np-masthead">
+    <svg class="np-emblem" width="40" height="30" viewBox="0 0 48 36" fill="none" stroke="#0d0d0a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M24 6 C18 3 10 3 4 5 V29 C10 27 18 27 24 30 C30 27 38 27 44 29 V5 C38 3 30 3 24 6 Z" />
+      <path d="M24 6 V30" />
+      <path d="M8 10 H18 M8 14 H18 M8 18 H16" />
+      <path d="M30 10 H40 M30 14 H40 M32 18 H40" />
+    </svg>
+    <div class="np-h1">Education News Roundup</div>
+  </div>
+  <div class="np-rule-heavy"></div>
+  <div class="np-rule-thin"></div>
+  <div class="np-dateline">Monday 9 November 2026</div>
+
+  <div class="np-body">
+    <div class="np-country">Malawi</div>
+<!-- ══════ ARTICLE: Persisting Acute Food Insecurity in Africa Tied to Conflict — delete this whole block down to "END ARTICLE" to remove it ══════ -->
+<div class="np-card--media">
+      <div class="np-card-media">
+        <div class="np-photo-slot">
+          <!-- ═══ IMAGE: replace the <svg>...</svg> below with your own artwork — e.g. <img src="your-file.png" alt="" style="width:82%;height:82%;object-fit:contain;"> — keep this outer .np-photo-slot div as-is, it provides the frame/border/texture ═══ -->
+          <svg viewBox="0 0 320 200" fill="none" stroke="#0d0d0a" stroke-linecap="round" stroke-linejoin="round">
+            <g stroke-width="2.2">
+              <path d="M160 76 C138 62 78 60 34 68 V178 C78 170 138 172 160 186 C182 172 242 170 286 178 V68 C242 60 182 62 160 76 Z" />
+              <path d="M160 76 V186" />
+            </g>
+            <g stroke-width="1.6" opacity="0.75">
+              <path d="M52 90 H140" /><path d="M52 104 H140" /><path d="M52 118 H130" /><path d="M52 132 H140" /><path d="M52 146 H124" /><path d="M52 160 H136" />
+              <path d="M180 90 H268" /><path d="M180 104 H268" /><path d="M180 118 H258" /><path d="M180 132 H268" /><path d="M180 146 H252" /><path d="M180 160 H264" />
+            </g>
+          </svg>
+          <!-- ═══ END IMAGE ═══ -->
+        </div>
+      </div>
+      <div class="np-kicker">Teachers, Schools &amp; Continuity</div>
+      <div class="np-hed"><a href="https://africacenter.org/spotlight/persisting-acute-food-insecurity-in-africa-tied-to-conflict/" target="_blank" rel="noopener">Persisting Acute Food Insecurity in Africa Tied to Conflict</a></div>
+      <div class="np-byline">Africa Center for Strategic Studies — 4 Nov 2026</div>
+      <div class="np-excerpt"><p>Record levels of acute food insecurity persist in Africa due to ongoing conflicts and a series of economic shocks from the COVID pandemic to the constriction of maritime traffic that have kept food prices elevated.</p><p>A fighter patrols a destroyed market in Khartoum, Sudan. (Photo: AFP)</p><p>Conflict continues to be the primary driver of acute food insecurity in Africa.</p></div>
+    </div>
+<!-- ══════ END ARTICLE ══════ -->
+<!-- ══════ ARTICLE: ‘From assuming to knowing’: How impact evaluations support the design, delivery, — delete this whole block down to "END ARTICLE" to remove it ══════ -->
+<div class="np-card">
+      <div class="np-kicker">Policy, Budget &amp; Funding</div>
+            <div class="np-hed"><a href="https://www.ifpri.org/blog/from-assuming-to-knowing-how-impact-evaluations-support-the-design-delivery-and-scale-up-of-school-meal-programs/" target="_blank" rel="noopener">‘From assuming to knowing’: How impact evaluations support the design, delivery, and scale-up of school meal programs</a></div>
+      <div class="np-byline">IFPRI — 4 Nov 2026</div>
+      <div class="np-excerpt"><!-- NO EXCERPT — to add one, replace the <p class="np-read-link"> line below with:
+     <p>First paragraph…</p><p>Second paragraph… (optional)</p> -->
+<p class="np-read-link"><a href="https://www.ifpri.org/blog/from-assuming-to-knowing-how-impact-evaluations-support-the-design-delivery-and-scale-up-of-school-meal-programs/" target="_blank" rel="noopener">Read article</a></p></div>
+    </div>
+<!-- ══════ END ARTICLE ══════ -->
+<!-- ══════ ARTICLE: HRDC, NGORA set for talk — delete this whole block down to "END ARTICLE" to remove it ══════ -->
+<div class="np-card">
+      <div class="np-kicker">Policy, Budget &amp; Funding</div>
+            <div class="np-hed"><a href="https://malawi24.com/2026/11/07/hrdc-ngora-set-for-talk/" target="_blank" rel="noopener">HRDC, NGORA set for talk</a></div>
+      <div class="np-byline">Malawi24 — 7 Nov 2026</div>
+      <div class="np-excerpt"><!-- NO EXCERPT — to add one, replace the <p class="np-read-link"> line below with:
+     <p>First paragraph…</p><p>Second paragraph… (optional)</p> -->
+<p class="np-read-link"><a href="https://malawi24.com/2026/11/07/hrdc-ngora-set-for-talk/" target="_blank" rel="noopener">Read article</a></p></div>
+    </div>
+<!-- ══════ END ARTICLE ══════ -->
+
+    <div class="np-divider"></div>
+
+    <div class="np-columns">
+      <div class="np-country">Sierra Leone</div>
+<!-- ══════ ARTICLE: Sierra Leone: Marampa mines faces serious financial challenges — delete this whole block down to "END ARTICLE" to remove it ══════ -->
+<div class="np-card">
+      <div class="np-kicker">Policy, Budget &amp; Funding</div>
+            <div class="np-hed"><a href="http://www.thepatrioticvanguard.com/sierra-leone-marampa-mines-faces-serious-financial-challenges" target="_blank" rel="noopener">Sierra Leone: Marampa mines faces serious financial challenges</a></div>
+      <div class="np-byline">The Patriotic Vanguard — 8 Nov 2026</div>
+      <div class="np-excerpt"><p>Inhabitants of Marampa Chiefdom in Port Loko district in the north of Sierra Leone are anxiously awaiting the swift intervention of the government  in the financial crisis facing Marampa Mines (photo) currently.</p><p>Marampa Mines Limited operates an open-pit iron ore mine in Lunsar, Marampa Chiefdom, Port Loko District. The company is 90% owned by Gerald Group, an American company, and 10% owned by the Government of Sierra Leone. It announced a temporary suspension of operations last month due to financial challenges.</p><p>It could be recalled that the government of Sierra Leone has confirmed that it is seriously engaging Marampa Mines to rescue its operations. It was reported that the company is constrained in securing additional fuel supplies and must conserve fuel during the suspension.</p></div>
+    </div>
+<!-- ══════ END ARTICLE ══════ -->
+<!-- ══════ ARTICLE: Persisting Acute Food Insecurity in Africa Tied to Conflict — delete this whole block down to "END ARTICLE" to remove it ══════ -->
+<div class="np-card">
+      <div class="np-kicker">Teachers, Schools &amp; Continuity</div>
+            <div class="np-hed"><a href="https://africacenter.org/spotlight/persisting-acute-food-insecurity-in-africa-tied-to-conflict/" target="_blank" rel="noopener">Persisting Acute Food Insecurity in Africa Tied to Conflict</a></div>
+      <div class="np-byline">Africa Center for Strategic Studies — 4 Nov 2026</div>
+      <div class="np-excerpt"><p>Record levels of acute food insecurity persist in Africa due to ongoing conflicts and a series of economic shocks from the COVID pandemic to the constriction of maritime traffic that have kept food prices elevated.</p><p>A fighter patrols a destroyed market in Khartoum, Sudan. (Photo: AFP)</p><p>Conflict continues to be the primary driver of acute food insecurity in Africa.</p></div>
+    </div>
+<!-- ══════ END ARTICLE ══════ -->
+<!-- ══════ ARTICLE: Brazil Tested AI in 178 Schools Before Buying EduTech. Gates Is Buying First. — delete this whole block down to "END ARTICLE" to remove it ══════ -->
+<div class="np-card">
+      <div class="np-kicker">Policy, Budget &amp; Funding</div>
+            <div class="np-hed"><a href="https://www.ictworks.org/brazil-tested-ai-in-178-schools-before-buying-edutech-gates-is-buying-first/" target="_blank" rel="noopener">Brazil Tested AI in 178 Schools Before Buying EduTech. Gates Is Buying First.</a></div>
+      <div class="np-byline">ICTworks — 5 Nov 2026</div>
+      <div class="np-excerpt"><p>In 2019, the education department in Brazil, handed economists 178 public schools and let them randomize which ones got an AI essay-feedback tool called Letrus. The state bought Letrus for every public high school senior only after the result came back.</p><p>On September 14, the Gates Foundation pledged about $400 million for AI in schools, ahead of any comparable result for the tools its own annual report holds up as proof.</p><p>Bill Gates makes the case for speed in the 2026 Goalkeepers Report . Many AI tools are “still in pilot mode,” he writes, and the distance from pilot to scale “could be much shorter than it was for earlier technologies.” Within three years, he says, the most promising tools will be broadly deployed.  Gates Foundation CEO Mark Suzman told GeekWire that the education work is “still on a relatively small scale.”</p></div>
+    </div>
+<!-- ══════ END ARTICLE ══════ -->
+
+<div class="np-country">Tanzania</div>
+<!-- ══════ ARTICLE: Preparing Educators for an AI-Driven Future: Who Is Teaching the Teacher? — delete this whole block down to "END ARTICLE" to remove it ══════ -->
+<div class="np-card">
+      <div class="np-kicker">Technology &amp; Innovation in Education</div>
+            <div class="np-hed"><a href="https://www.cnbcafrica.com/media/xjiwi_cu858/edtech-monday-preparing-learners-for-an-ai-driven-world-who-is-teaching-the-teacher" target="_blank" rel="noopener">Preparing Educators for an AI-Driven Future: Who Is Teaching the Teacher?</a></div>
+      <div class="np-byline">CNBC Africa — 2 Nov 2026</div>
+      <div class="np-excerpt"><!-- NO EXCERPT — to add one, replace the <p class="np-read-link"> line below with:
+     <p>First paragraph…</p><p>Second paragraph… (optional)</p> -->
+<p class="np-read-link"><a href="https://www.cnbcafrica.com/media/xjiwi_cu858/edtech-monday-preparing-learners-for-an-ai-driven-world-who-is-teaching-the-teacher" target="_blank" rel="noopener">Read article</a></p></div>
+    </div>
+<!-- ══════ END ARTICLE ══════ -->
+<!-- ══════ ARTICLE: Kenya News Agency - KNA. . President William Samoei Ruto: I challenge universiti — delete this whole block down to "END ARTICLE" to remove it ══════ -->
+<div class="np-card">
+      <div class="np-kicker">Policy, Budget &amp; Funding</div>
+            <div class="np-hed"><a href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYkRSNWprZGZ0Q3dEczFqekUyOF82YWt5ck9vT2RFTWZybUREQWNqRjZUWmw2NXI1VVpyaTNuaXo3SFQ0UlVXcl83YS1CNWZWWFVaeXc5eVNHejR0OTdXODBuTXlfbGFQbXZMVUd2RVVCWVNHc1ZpSmdLaFJiamlvVFBTTTdoSFV4U0hHbjhPaFZNXzBERjZnWUJPOVBkcktTamNubjRmbzk4VTVjb3F4aGFWRHZiQnE1NXIzMU5naHNMWHlwaFJDQUFOc1RSblFPVDhGX1pqTHE5OGpDVWJV?oc=5" target="_blank" rel="noopener">Kenya News Agency - KNA. . President William Samoei Ruto: I challenge universities to make commitments to teach through challenges and problems, let students apply their knowledge and give us results, and bring employers into the classroom.</a></div>
+      <div class="np-byline">Facebook — 5 Nov 2026</div>
+      <div class="np-excerpt"><!-- NO EXCERPT — to add one, replace the <p class="np-read-link"> line below with:
+     <p>First paragraph…</p><p>Second paragraph… (optional)</p> -->
+<p class="np-read-link"><a href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYkRSNWprZGZ0Q3dEczFqekUyOF82YWt5ck9vT2RFTWZybUREQWNqRjZUWmw2NXI1VVpyaTNuaXo3SFQ0UlVXcl83YS1CNWZWWFVaeXc5eVNHejR0OTdXODBuTXlfbGFQbXZMVUd2RVVCWVNHc1ZpSmdLaFJiamlvVFBTTTdoSFV4U0hHbjhPaFZNXzBERjZnWUJPOVBkcktTamNubjRmbzk4VTVjb3F4aGFWRHZiQnE1NXIzMU5naHNMWHlwaFJDQUFOc1RSblFPVDhGX1pqTHE5OGpDVWJV?oc=5" target="_blank" rel="noopener">Read article</a></p></div>
+    </div>
+<!-- ══════ END ARTICLE ══════ -->
+<!-- ══════ ARTICLE: NECTA Examination Results: Standard Seven pass rate rises to 85.22 percent — delete this whole block down to "END ARTICLE" to remove it ══════ -->
+<div class="np-card">
+      <div class="np-kicker">Learning Outcomes &amp; Assessment</div>
+            <div class="np-hed"><a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxNZDFMNGFCYV9GQ3d5R0ROcUI5a0Zxd0VOWEdIa2VLclduclFDLTdGbzN4NEVEdmhHNjZieVVUQlBxX3R1YlZlZkZPMDhWYmM2bjAyMHpfWXpDZ2xCZ3pGamtLZ0VOdlpEU1BSVU43R0VVOWRCaUxidjcwaVJUMk1pTlg2Nll1MDJrWFcxMEdwV1VFeWp6TTMyYUxCTl9IMldDNE5KUFNURUduTDJzamRCeUdsVXRaM2RWTGNjTVFxcHFTb2QwLXRqQWgtWjI1UQ?oc=5" target="_blank" rel="noopener">NECTA Examination Results: Standard Seven pass rate rises to 85.22 percent</a></div>
+      <div class="np-byline">thecitizen.co.tz — 3 Nov 2026</div>
+      <div class="np-excerpt"><!-- NO EXCERPT — to add one, replace the <p class="np-read-link"> line below with:
+     <p>First paragraph…</p><p>Second paragraph… (optional)</p> -->
+<p class="np-read-link"><a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxNZDFMNGFCYV9GQ3d5R0ROcUI5a0Zxd0VOWEdIa2VLclduclFDLTdGbzN4NEVEdmhHNjZieVVUQlBxX3R1YlZlZkZPMDhWYmM2bjAyMHpfWXpDZ2xCZ3pGamtLZ0VOdlpEU1BSVU43R0VVOWRCaUxidjcwaVJUMk1pTlg2Nll1MDJrWFcxMEdwV1VFeWp6TTMyYUxCTl9IMldDNE5KUFNURUduTDJzamRCeUdsVXRaM2RWTGNjTVFxcHFTb2QwLXRqQWgtWjI1UQ?oc=5" target="_blank" rel="noopener">Read article</a></p></div>
+    </div>
+<!-- ══════ END ARTICLE ══════ -->
+
+<div class="np-country">Burkina Faso</div>
+<!-- ══════ ARTICLE: Les fonds communs de l’éducation en Afrique : principes, mises en œuvre et étude — delete this whole block down to "END ARTICLE" to remove it ══════ -->
+<div class="np-card">
+      <div class="np-kicker">Policy, Budget &amp; Funding</div>
+            <div class="np-hed"><a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxObzd1T2RCeGdlUldQVHc2QUdJS2MwOEtjallhclJ5azZUNU0tc2RuTXNIVzdaakpJM0o4WXYtTC1xUjNOaG1DWmYwaENOb21qNk5YaFZxdkhTYWhzVlhGeGp5eUQ5SnVucEJkalNka2t1VGNTRUdMaU1aNzZrbzg5R2xpd0x2bTFLRlhzaFpoaGdZUXNtd2JPRXVmV3duODI2aUFrTGRoRGJSaHFTLWVZLVZRMm52U2Y3cmc?oc=5" target="_blank" rel="noopener">Les fonds communs de l’éducation en Afrique : principes, mises en œuvre et études de cas pays</a></div>
+      <div class="np-byline">AFD - Agence Française de Développement — 5 Oct 2024</div>
+      <div class="np-excerpt"><!-- NO EXCERPT — to add one, replace the <p class="np-read-link"> line below with:
+     <p>First paragraph…</p><p>Second paragraph… (optional)</p> -->
+<p class="np-read-link"><a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxObzd1T2RCeGdlUldQVHc2QUdJS2MwOEtjallhclJ5azZUNU0tc2RuTXNIVzdaakpJM0o4WXYtTC1xUjNOaG1DWmYwaENOb21qNk5YaFZxdkhTYWhzVlhGeGp5eUQ5SnVucEJkalNka2t1VGNTRUdMaU1aNzZrbzg5R2xpd0x2bTFLRlhzaFpoaGdZUXNtd2JPRXVmV3duODI2aUFrTGRoRGJSaHFTLWVZLVZRMm52U2Y3cmc?oc=5" target="_blank" rel="noopener">Read article</a></p></div>
+    </div>
+<!-- ══════ END ARTICLE ══════ -->
+<!-- ══════ ARTICLE: Haïti: UNICEF Snapshot WASH Choléra, janvier-mars 2018 (updated 15/04/2018) — delete this whole block down to "END ARTICLE" to remove it ══════ -->
+<div class="np-card">
+      <div class="np-kicker">Policy, Budget &amp; Funding</div>
+            <div class="np-hed"><a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ0lweE9seG00a290T2pqVEdwcExxSnl1UnNUblJiLXdLVnY5UDl6akY2LW45SDh2M2NTaFFzRE5hT244TFpzVy03UVZ4XzhFUjhLQ3pqaDdXbjdQOTEzX01TN2xoZTA1anhGMWpBaFp3LVh1V1FHcnhNaWl3NlpDSmNRZFRiN2JTZTIwYXRYTURXVHhLVDRyd0xzNjd6Mi1kUmZoZnFJMA?oc=5" target="_blank" rel="noopener">Haïti: UNICEF Snapshot WASH Choléra, janvier-mars 2018 (updated 15/04/2018)</a></div>
+      <div class="np-byline">ReliefWeb — 17 May 2018</div>
+      <div class="np-excerpt"><!-- NO EXCERPT — to add one, replace the <p class="np-read-link"> line below with:
+     <p>First paragraph…</p><p>Second paragraph… (optional)</p> -->
+<p class="np-read-link"><a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ0lweE9seG00a290T2pqVEdwcExxSnl1UnNUblJiLXdLVnY5UDl6akY2LW45SDh2M2NTaFFzRE5hT244TFpzVy03UVZ4XzhFUjhLQ3pqaDdXbjdQOTEzX01TN2xoZTA1anhGMWpBaFp3LVh1V1FHcnhNaWl3NlpDSmNRZFRiN2JTZTIwYXRYTURXVHhLVDRyd0xzNjd6Mi1kUmZoZnFJMA?oc=5" target="_blank" rel="noopener">Read article</a></p></div>
+    </div>
+<!-- ══════ END ARTICLE ══════ -->
+<!-- ══════ ARTICLE: Persisting Acute Food Insecurity in Africa Tied to Conflict — delete this whole block down to "END ARTICLE" to remove it ══════ -->
+<div class="np-card">
+      <div class="np-kicker">Teachers, Schools &amp; Continuity</div>
+            <div class="np-hed"><a href="https://africacenter.org/spotlight/persisting-acute-food-insecurity-in-africa-tied-to-conflict/" target="_blank" rel="noopener">Persisting Acute Food Insecurity in Africa Tied to Conflict</a></div>
+      <div class="np-byline">Africa Center for Strategic Studies — 4 Nov 2026</div>
+      <div class="np-excerpt"><p>Record levels of acute food insecurity persist in Africa due to ongoing conflicts and a series of economic shocks from the COVID pandemic to the constriction of maritime traffic that have kept food prices elevated.</p><p>A fighter patrols a destroyed market in Khartoum, Sudan. (Photo: AFP)</p><p>Conflict continues to be the primary driver of acute food insecurity in Africa.</p></div>
+    </div>
+<!-- ══════ END ARTICLE ══════ -->
+
+<div class="np-country">Ghana</div>
+<!-- ══════ ARTICLE: Parliament’s Human Rights Committee calls for reintroduction of safe disciplinar — delete this whole block down to "END ARTICLE" to remove it ══════ -->
+<div class="np-card">
+      <div class="np-kicker">Policy, Budget &amp; Funding</div>
+      <div class="np-photo-slot">
+          <!-- ═══ IMAGE: replace the <svg>...</svg> below with your own artwork — e.g. <img src="your-file.png" alt="" style="width:82%;height:82%;object-fit:contain;"> — keep this outer .np-photo-slot div as-is, it provides the frame/border/texture ═══ -->
+          <svg viewBox="0 0 320 200" fill="none" stroke="#0d0d0a" stroke-linecap="round" stroke-linejoin="round">
+            <g stroke-width="1" opacity="0.45">
+              <path d="M160 20 L160 2" />
+              <path d="M160 20 L130 6" />
+              <path d="M160 20 L190 6" />
+              <path d="M160 20 L104 16" />
+              <path d="M160 20 L216 16" />
+            </g>
+            <rect x="126" y="18" width="68" height="28" stroke-width="2.2" />
+            <rect x="52" y="44" width="216" height="128" stroke-width="2.4" />
+            <path d="M76 128 H244" stroke-width="1.3" opacity="0.6" />
+            <text x="160" y="112" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="700" fill="#0d0d0a" stroke="none" text-anchor="middle" letter-spacing="2">abcdef</text>
+          </svg>
+          <!-- ═══ END IMAGE ═══ -->
+        </div>
+      <div class="np-hed"><a href="https://www.modernghana.com/parliaments-human-rights-committee-calls-for-reintroduction-of-safe-disciplinary-measures-in-shss/" target="_blank" rel="noopener">Parliament’s Human Rights Committee calls for reintroduction of safe disciplinary measures in SHSs</a></div>
+      <div class="np-byline">Modern Ghana — 3 Nov 2026</div>
+      <div class="np-excerpt"><!-- NO EXCERPT — to add one, replace the <p class="np-read-link"> line below with:
+     <p>First paragraph…</p><p>Second paragraph… (optional)</p> -->
+<p class="np-read-link"><a href="https://www.modernghana.com/parliaments-human-rights-committee-calls-for-reintroduction-of-safe-disciplinary-measures-in-shss/" target="_blank" rel="noopener">Read article</a></p></div>
+    </div>
+<!-- ══════ END ARTICLE ══════ -->
+<!-- ══════ ARTICLE: World Vision Ghana named non-profit organisation of the year at CIMG Awards — delete this whole block down to "END ARTICLE" to remove it ══════ -->
+<div class="np-card">
+      <div class="np-kicker">Learning Outcomes &amp; Assessment</div>
+            <div class="np-hed"><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxOd042TjE1LS1oYkZLQTVfT2oyVHRSM1g2TFhiRFpkUW0zeWRJOTRNU1RmN2plNXIzMUdTV1FSUWZVNGt2QWhOekFTOHRNTFpGS2JLeFgxcWwzc2dqTk1rd0lVdUlXZ2NUN3RiejAyLWtwa2FLNVNhdkpiZjBXTTdrbDJHcENpbG5zUTdBYmEwNEhwMDhjUGJxTXJBaldIbGNTN2lDclYtdUpablB4RElXemZZdw?oc=5" target="_blank" rel="noopener">World Vision Ghana named non-profit organisation of the year at CIMG Awards</a></div>
+      <div class="np-byline">CitiNewsroom.com — 3 Nov 2026</div>
+      <div class="np-excerpt"><!-- NO EXCERPT — to add one, replace the <p class="np-read-link"> line below with:
+     <p>First paragraph…</p><p>Second paragraph… (optional)</p> -->
+<p class="np-read-link"><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxOd042TjE1LS1oYkZLQTVfT2oyVHRSM1g2TFhiRFpkUW0zeWRJOTRNU1RmN2plNXIzMUdTV1FSUWZVNGt2QWhOekFTOHRNTFpGS2JLeFgxcWwzc2dqTk1rd0lVdUlXZ2NUN3RiejAyLWtwa2FLNVNhdkpiZjBXTTdrbDJHcENpbG5zUTdBYmEwNEhwMDhjUGJxTXJBaldIbGNTN2lDclYtdUpablB4RElXemZZdw?oc=5" target="_blank" rel="noopener">Read article</a></p></div>
+    </div>
+<!-- ══════ END ARTICLE ══════ -->
+<!-- ══════ ARTICLE: Digital learning anxiety and UTAUT predictors of university students’ intention  — delete this whole block down to "END ARTICLE" to remove it ══════ -->
+<div class="np-card">
+      <div class="np-kicker">Technology &amp; Innovation in Education</div>
+            <div class="np-hed"><a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxQMWppU1E0SVNWcWs0VHJaOGFRRktIQnJoRThEQTU1cDNYc2o2SUVVZ0NGS3pxbDA0dFRzMFpGa21TVGNMN2lnSG5lbUh0Y05PeXUzNVJYWDFaSEp4a1l0VFZhRnllMlVTU3hsWVlvVWM4LUktelNGdGY3WnlqNWNXTHBrSVVaUWdPWXZFMUVmOXQ?oc=5" target="_blank" rel="noopener">Digital learning anxiety and UTAUT predictors of university students’ intention to use generative artificial intelligence in Ghana</a></div>
+      <div class="np-byline">Frontiers — 16 Oct 2026</div>
+      <div class="np-excerpt"><!-- NO EXCERPT — to add one, replace the <p class="np-read-link"> line below with:
+     <p>First paragraph…</p><p>Second paragraph… (optional)</p> -->
+<p class="np-read-link"><a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxQMWppU1E0SVNWcWs0VHJaOGFRRktIQnJoRThEQTU1cDNYc2o2SUVVZ0NGS3pxbDA0dFRzMFpGa21TVGNMN2lnSG5lbUh0Y05PeXUzNVJYWDFaSEp4a1l0VFZhRnllMlVTU3hsWVlvVWM4LUktelNGdGY3WnlqNWNXTHBrSVVaUWdPWXZFMUVmOXQ?oc=5" target="_blank" rel="noopener">Read article</a></p></div>
+    </div>
+<!-- ══════ END ARTICLE ══════ -->
+
+<div class="np-country">Liberia</div>
+<!-- ══════ ARTICLE: MOE Reviews Education Policies, Seeks Accountability — delete this whole block down to "END ARTICLE" to remove it ══════ -->
+<div class="np-card">
+      <div class="np-kicker">Learning Outcomes &amp; Assessment</div>
+            <div class="np-hed"><a href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWDlhQjl6ZGJrUlNISmZxVnFlZ3RWOElBM2MweWswOEw5T1pQYmJGUktDSEhzSTgtY3VlbU1UTlFJcmVBYVB4ZlpXRFI3NmlzalgzOWx2OHFib3IyR3h3WlFGVkNaUWVWckhDUU1vc1poZWxGbEVGTUxXUmN6aTRNUTF1RE1EN2xaUjVKNkF2OHZfNHpEQVdHUmVfNFE2QW1nZ3NOYVhNQm9qWTBYTWNKN3NiRHhKUy03QXF3b2FIMFVfWFNQVVA5VmJQS01GRjZiTjFpMjB3?oc=5" target="_blank" rel="noopener">MOE Reviews Education Policies, Seeks Accountability</a></div>
+      <div class="np-byline">liberianobserver.com — 3 Nov 2026</div>
+      <div class="np-excerpt"><!-- NO EXCERPT — to add one, replace the <p class="np-read-link"> line below with:
+     <p>First paragraph…</p><p>Second paragraph… (optional)</p> -->
+<p class="np-read-link"><a href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWDlhQjl6ZGJrUlNISmZxVnFlZ3RWOElBM2MweWswOEw5T1pQYmJGUktDSEhzSTgtY3VlbU1UTlFJcmVBYVB4ZlpXRFI3NmlzalgzOWx2OHFib3IyR3h3WlFGVkNaUWVWckhDUU1vc1poZWxGbEVGTUxXUmN6aTRNUTF1RE1EN2xaUjVKNkF2OHZfNHpEQVdHUmVfNFE2QW1nZ3NOYVhNQm9qWTBYTWNKN3NiRHhKUy03QXF3b2FIMFVfWFNQVVA5VmJQS01GRjZiTjFpMjB3?oc=5" target="_blank" rel="noopener">Read article</a></p></div>
+    </div>
+<!-- ══════ END ARTICLE ══════ -->
+<!-- ══════ ARTICLE: Preparing Educators for an AI-Driven Future: Who Is Teaching the Teacher? — delete this whole block down to "END ARTICLE" to remove it ══════ -->
+<div class="np-card">
+      <div class="np-kicker">Technology &amp; Innovation in Education</div>
+            <div class="np-hed"><a href="https://www.cnbcafrica.com/media/xjiwi_cu858/edtech-monday-preparing-learners-for-an-ai-driven-world-who-is-teaching-the-teacher" target="_blank" rel="noopener">Preparing Educators for an AI-Driven Future: Who Is Teaching the Teacher?</a></div>
+      <div class="np-byline">CNBC Africa — 2 Nov 2026</div>
+      <div class="np-excerpt"><!-- NO EXCERPT — to add one, replace the <p class="np-read-link"> line below with:
+     <p>First paragraph…</p><p>Second paragraph… (optional)</p> -->
+<p class="np-read-link"><a href="https://www.cnbcafrica.com/media/xjiwi_cu858/edtech-monday-preparing-learners-for-an-ai-driven-world-who-is-teaching-the-teacher" target="_blank" rel="noopener">Read article</a></p></div>
+    </div>
+<!-- ══════ END ARTICLE ══════ -->
+<!-- ══════ ARTICLE: Liberia: Ministry of Education Reviews Progress and Priorities to Strengthen Edu — delete this whole block down to "END ARTICLE" to remove it ══════ -->
+<div class="np-card">
+      <div class="np-kicker">Policy, Budget &amp; Funding</div>
+            <div class="np-hed"><a href="https://www.zawya.com/en/" target="_blank" rel="noopener">Liberia: Ministry of Education Reviews Progress and Priorities to Strengthen Education Reform</a></div>
+      <div class="np-byline">Zawya — 6 Nov 2026</div>
+      <div class="np-excerpt"><!-- NO EXCERPT — to add one, replace the <p class="np-read-link"> line below with:
+     <p>First paragraph…</p><p>Second paragraph… (optional)</p> -->
+<p class="np-read-link"><a href="https://www.zawya.com/en/" target="_blank" rel="noopener">Read article</a></p></div>
+    </div>
+<!-- ══════ END ARTICLE ══════ -->
+
+    </div>
+  </div>
+
+  <div class="np-footer">
+    <strong>Education News Roundup</strong><br>
+    Monday 9 November 2026 &nbsp;·&nbsp; Mon, 09 Nov 2026 07:42 UTC<br>
+    Articles sourced from Google News RSS · Top 3 per country ranked by estimated reach<br>
+    Excerpts reproduced verbatim from publisher pages where accessible<br><br>
+    This roundup is produced automatically through a news scraper. Kindly click each article
+    title to read the full piece on the original publisher's site. Content has not always been
+    editorially reviewed.<br><br>
+    Tags applied where terms appear in article titles or extracted text:
+    <strong class="np-tag-legend">Youth · Women · Disabilities · Refugees · IW</strong>
+  </div>
+</div>
+
+</body>
+</html>
