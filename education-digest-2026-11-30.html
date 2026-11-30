@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Education News Roundup — Monday 30 November 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Oswald:wght@500;600;700&family=PT+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; border-radius: 0 !important; box-shadow: none !important; }
+:root { --page-bg: #d9d4c2; --ink: #0d0d0a; --ink-3: #4a463c; color-scheme: light; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --page-bg: #15140f; --ink: #ece8de; --ink-3: #b0ab99; }
+}
+:root[data-theme="dark"] { --page-bg: #15140f; --ink: #ece8de; --ink-3: #b0ab99; }
+
+body { background: var(--page-bg); font-family: 'PT Serif', Georgia, serif; padding: 24px 12px 80px; }
+
+.np {
+  max-width: 980px; margin: 0 auto; color: var(--ink);
+  background: #f0ecdf;
+  background-image: radial-gradient(rgba(0,0,0,0.05) 0.6px, transparent 0.6px);
+  background-size: 2.4px 2.4px;
+  border: 1px solid var(--ink);
+}
+.np-masthead { padding: 16px 20px 0; text-align: center; }
+.np-emblem { display: block; margin: 0 auto 4px; }
+.np-h1 {
+  font-family: 'Playfair Display', serif; font-weight: 900; font-size: 64px; line-height: 0.92;
+  letter-spacing: -0.02em; text-transform: uppercase; margin: 6px 0 2px;
+}
+.np-rule-heavy { height: 7px; background: var(--ink); margin: 4px 0 0; }
+.np-rule-thin  { height: 1px; background: var(--ink); margin: 2px 0 0; }
+.np-dateline {
+  font-family: 'Oswald', sans-serif; font-size: 11px; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase;
+  color: var(--ink-3); padding: 6px 20px 8px; border-bottom: 3px solid var(--ink); text-align: center;
+}
+.np-body { padding: 0 20px 24px; }
+
+.np-country {
+  font-family: 'Playfair Display', serif; font-weight: 900; font-size: 34px; text-transform: uppercase;
+  letter-spacing: -0.01em; line-height: 1; border-bottom: 3px solid var(--ink); padding: 10px 0 6px; margin-bottom: 12px;
+  break-after: avoid; break-inside: avoid;
+}
+.np-divider { height: 1px; background: var(--ink-3); opacity: 0.4; margin: 36px 0 4px; }
+.np-empty { font-family: 'Oswald', sans-serif; font-size: 13px; color: var(--ink-3); font-style: italic; padding: 12px 0; }
+
+/* Continuous flow section: real 2-column newsprint text */
+.np-columns { columns: 2; column-gap: 20px; column-rule: 1px solid var(--ink); }
+.np-card { break-inside: avoid; margin-bottom: 14px; padding-bottom: 12px; border-bottom: 1px solid #a89f88; }
+
+/* Lead country's featured card — float, NOT grid, so long excerpts wrap
+   around the image then continue full-width instead of leaving a gap */
+.np-card--media { margin-bottom: 20px; padding-bottom: 16px; border-bottom: 1px solid #a89f88; break-inside: avoid; }
+.np-card--media::after { content: ''; display: table; clear: both; }
+.np-card-media { float: left; width: 260px; margin-right: 22px; margin-bottom: 10px; }
+.np-card-media .np-photo-slot { margin-bottom: 0; }
+
+.np-kicker { font-family: 'Oswald', sans-serif; font-size: 9.5px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 2px; }
+.np-hed { font-family: 'PT Serif', Georgia, serif; font-size: 17.5px; font-weight: 700; line-height: 1.15; letter-spacing: -0.01em; margin-bottom: 3px; }
+.np-hed a { color: var(--ink); text-decoration: none; }
+.np-byline { font-family: 'Oswald', sans-serif; font-size: 9.5px; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 5px; }
+.np-excerpt { font-family: 'PT Serif', Georgia, serif; font-size: 12.5px; line-height: 1.42; text-align: justify; hyphens: auto; color: #1c1a14; }
+.np-excerpt p { margin-bottom: 4px; }
+.np-read-link { font-family: 'Oswald', sans-serif; font-size: 11px; }
+.np-read-link a { color: var(--ink); text-decoration: underline; }
+
+.np-photo-slot {
+  width: 100%; aspect-ratio: 16/10; margin-bottom: 8px; position: relative; overflow: hidden;
+  background: #e4dfcd; border: 1.5px solid var(--ink); display: flex; align-items: center; justify-content: center;
+}
+.np-photo-slot svg { width: 82%; height: 82%; }
+.np-photo-slot::after {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background-image: radial-gradient(circle, var(--ink) 0.6px, transparent 0.6px);
+  background-size: 3.2px 3.2px; opacity: 0.28; mix-blend-mode: multiply;
+}
+
+.np-tags { margin-bottom: 6px; }
+.np-tag {
+  display: inline-block; font-family: 'Oswald', sans-serif; font-size: 9px; font-weight: 700;
+  letter-spacing: 0.08em; text-transform: uppercase; padding: 2px 6px; border: 1px solid currentColor;
+  margin-right: 5px;
+}
+
+.np-footer {
+  font-family: 'Oswald', sans-serif; font-size: 10.5px; color: var(--ink-3); text-align: center;
+  padding: 22px 20px; border-top: 3px double var(--ink); line-height: 1.9;
+}
+.np-footer strong { color: var(--ink); font-family: 'Playfair Display', serif; font-size: 13px; text-transform: uppercase; letter-spacing: 0.04em; }
+.np-footer .np-tag-legend { font-family: 'Oswald', sans-serif; font-size: 10.5px; text-transform: none; letter-spacing: 0.04em; }
+
+@media (max-width: 620px) {
+  .np-columns { columns: 1; }
+  .np-card-media { float: none; width: 100%; margin-right: 0; }
+  .np-h1 { font-size: 38px; }
+}
+</style>
+</head>
+<body>
+
+<div class="np">
+  <div class="np-masthead">
+    <svg class="np-emblem" width="40" height="30" viewBox="0 0 48 36" fill="none" stroke="#0d0d0a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M24 6 C18 3 10 3 4 5 V29 C10 27 18 27 24 30 C30 27 38 27 44 29 V5 C38 3 30 3 24 6 Z" />
+      <path d="M24 6 V30" />
+      <path d="M8 10 H18 M8 14 H18 M8 18 H16" />
+      <path d="M30 10 H40 M30 14 H40 M32 18 H40" />
+    </svg>
+    <div class="np-h1">Education News Roundup</div>
+  </div>
+  <div class="np-rule-heavy"></div>
+  <div class="np-rule-thin"></div>
+  <div class="np-dateline">Monday 30 November 2026</div>
+
+  <div class="np-body">
+    <div class="np-country">Malawi</div>
+<!-- ══════ ARTICLE: From School Connectivity to Development Impact (SSIR) — delete this whole block down to "END ARTICLE" to remove it ══════ -->
+<div class="np-card--media">
+      <div class="np-card-media">
+        <div class="np-photo-slot">
+          <!-- ═══ IMAGE: replace the <svg>...</svg> below with your own artwork — e.g. <img src="your-file.png" alt="" style="width:82%;height:82%;object-fit:contain;"> — keep this outer .np-photo-slot div as-is, it provides the frame/border/texture ═══ -->
+          <svg viewBox="0 0 320 200" fill="none" stroke="#0d0d0a" stroke-linecap="round" stroke-linejoin="round">
+            <g stroke-width="2.2">
+              <path d="M160 76 C138 62 78 60 34 68 V178 C78 170 138 172 160 186 C182 172 242 170 286 178 V68 C242 60 182 62 160 76 Z" />
+              <path d="M160 76 V186" />
+            </g>
+            <g stroke-width="1.6" opacity="0.75">
+              <path d="M52 90 H140" /><path d="M52 104 H140" /><path d="M52 118 H130" /><path d="M52 132 H140" /><path d="M52 146 H124" /><path d="M52 160 H136" />
+              <path d="M180 90 H268" /><path d="M180 104 H268" /><path d="M180 118 H258" /><path d="M180 132 H268" /><path d="M180 146 H252" /><path d="M180 160 H264" />
+            </g>
+          </svg>
+          <!-- ═══ END IMAGE ═══ -->
+        </div>
+      </div>
+      <div class="np-kicker">Teachers, Schools &amp; Continuity</div>
+      <div class="np-hed"><a href="https://ssir.org/articles/entry/giga-kenyan-schools-economic-development" target="_blank" rel="noopener">From School Connectivity to Development Impact (SSIR)</a></div>
+      <div class="np-byline">Stanford Social Innovation Review — 23 Nov 2026</div>
+      <div class="np-excerpt"><p>In 2017, Christopher Fabian arrived at a friend’s office in San Francisco for an unexpected meeting with Rwandan President Paul Kagame. Fabian, working at the United Nations Children’s Fund (UNICEF), was joined by its executive director, Henrietta Fore, and Doreen Bogdan-Martin from the International Telecommunication Union (ITU). Fabian brought a map of Rwanda marked with dots representing the country’s schools: green for those connected to the internet, red for those that were not.</p><p>Kagame studied the map and immediately noticed something. Rwanda had recently connected health centers across the country’s northeast. Why, he asked, were the schools in the same area still unconnected? For Fabian, the question pointed to something larger than school connectivity itself. “It set us off on thinking about all of the other network effects of connecting one thing and another,” he says.</p><p>The encounter crystallized a problem Fabian had been confronting for several years. While running UNICEF’s Innovation Fund, he had pioneered early-stage financing to technology ventures in emerging markets, from drone operators in Malawi to chatbot developers in Cambodia. Again and again, promising ventures would reach a certain point and then stall.</p></div>
+    </div>
+<!-- ══════ END ARTICLE ══════ -->
+<!-- ══════ ARTICLE: Malawi Has Made Secondary School Free. A New Africa Report Shows What It Takes t — delete this whole block down to "END ARTICLE" to remove it ══════ -->
+<div class="np-card">
+      <div class="np-kicker">Policy, Budget &amp; Funding</div>
+            <div class="np-hed"><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTFBZdFVCWTU5N1lPYnlSVzJXZ2lYWkZYeVVESGc2M1k1b1BGNlV0YjdDQjJQTl8zU1Z4Rmg3UU1QS2g0dC1mQjNhdjR3YTZzT09Fd25heklJTk92SGNXV0E1U09vYjIyRW9OMjJBMjQwLUpLcTl2cEE?oc=5" target="_blank" rel="noopener">Malawi Has Made Secondary School Free. A New Africa Report Shows What It Takes to Make It Work</a></div>
+      <div class="np-byline">AfricaBrief — 24 Nov 2026</div>
+      <div class="np-excerpt"><!-- NO EXCERPT — to add one, replace the <p class="np-read-link"> line below with:
+     <p>First paragraph…</p><p>Second paragraph… (optional)</p> -->
+<p class="np-read-link"><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTFBZdFVCWTU5N1lPYnlSVzJXZ2lYWkZYeVVESGc2M1k1b1BGNlV0YjdDQjJQTl8zU1Z4Rmg3UU1QS2g0dC1mQjNhdjR3YTZzT09Fd25heklJTk92SGNXV0E1U09vYjIyRW9OMjJBMjQwLUpLcTl2cEE?oc=5" target="_blank" rel="noopener">Read article</a></p></div>
+    </div>
+<!-- ══════ END ARTICLE ══════ -->
+<!-- ══════ ARTICLE: Schools to close on 11 December — delete this whole block down to "END ARTICLE" to remove it ══════ -->
+<div class="np-card">
+      <div class="np-kicker">Learning Outcomes &amp; Assessment</div>
+            <div class="np-hed"><a href="https://malawi24.com/2026/11/25/schools-to-close-on-11-december/" target="_blank" rel="noopener">Schools to close on 11 December</a></div>
+      <div class="np-byline">Malawi24 — 25 Nov 2026</div>
+      <div class="np-excerpt"><!-- NO EXCERPT — to add one, replace the <p class="np-read-link"> line below with:
+     <p>First paragraph…</p><p>Second paragraph… (optional)</p> -->
+<p class="np-read-link"><a href="https://malawi24.com/2026/11/25/schools-to-close-on-11-december/" target="_blank" rel="noopener">Read article</a></p></div>
+    </div>
+<!-- ══════ END ARTICLE ══════ -->
+
+    <div class="np-divider"></div>
+
+    <div class="np-columns">
+      <div class="np-country">Sierra Leone</div>
+<!-- ══════ ARTICLE: From School Connectivity to Development Impact (SSIR) — delete this whole block down to "END ARTICLE" to remove it ══════ -->
+<div class="np-card">
+      <div class="np-kicker">Teachers, Schools &amp; Continuity</div>
+            <div class="np-hed"><a href="https://ssir.org/articles/entry/giga-kenyan-schools-economic-development" target="_blank" rel="noopener">From School Connectivity to Development Impact (SSIR)</a></div>
+      <div class="np-byline">Stanford Social Innovation Review — 23 Nov 2026</div>
+      <div class="np-excerpt"><p>In 2017, Christopher Fabian arrived at a friend’s office in San Francisco for an unexpected meeting with Rwandan President Paul Kagame. Fabian, working at the United Nations Children’s Fund (UNICEF), was joined by its executive director, Henrietta Fore, and Doreen Bogdan-Martin from the International Telecommunication Union (ITU). Fabian brought a map of Rwanda marked with dots representing the country’s schools: green for those connected to the internet, red for those that were not.</p><p>Kagame studied the map and immediately noticed something. Rwanda had recently connected health centers across the country’s northeast. Why, he asked, were the schools in the same area still unconnected? For Fabian, the question pointed to something larger than school connectivity itself. “It set us off on thinking about all of the other network effects of connecting one thing and another,” he says.</p><p>The encounter crystallized a problem Fabian had been confronting for several years. While running UNICEF’s Innovation Fund, he had pioneered early-stage financing to technology ventures in emerging markets, from drone operators in Malawi to chatbot developers in Cambodia. Again and again, promising ventures would reach a certain point and then stall.</p></div>
+    </div>
+<!-- ══════ END ARTICLE ══════ -->
+<!-- ══════ ARTICLE: Kenya leading in green skills and curriculum reform, report shows — delete this whole block down to "END ARTICLE" to remove it ══════ -->
+<div class="np-card">
+      <div class="np-kicker">Policy, Budget &amp; Funding</div>
+            <div class="np-hed"><a href="https://citizen.digital/article/kenya-leading-in-green-skills-and-curriculum-reform-report-shows" target="_blank" rel="noopener">Kenya leading in green skills and curriculum reform, report shows</a></div>
+      <div class="np-byline">Citizen Digital — 24 Nov 2026</div>
+      <div class="np-excerpt"><!-- NO EXCERPT — to add one, replace the <p class="np-read-link"> line below with:
+     <p>First paragraph…</p><p>Second paragraph… (optional)</p> -->
+<p class="np-read-link"><a href="https://citizen.digital/article/kenya-leading-in-green-skills-and-curriculum-reform-report-shows" target="_blank" rel="noopener">Read article</a></p></div>
+    </div>
+<!-- ══════ END ARTICLE ══════ -->
+<!-- ══════ ARTICLE: BRAZIL: Salesian missionaries improve education, recreation for more than 960 pe — delete this whole block down to "END ARTICLE" to remove it ══════ -->
+<div class="np-card">
+      <div class="np-kicker">Policy, Budget &amp; Funding</div>
+            <div class="np-hed"><a href="https://missionnewswire.org/brazil-salesian-missionaries-improve-education-recreation-for-more-than-960-people-thanks-to-donor-funding-from-salesian-missions/" target="_blank" rel="noopener">BRAZIL: Salesian missionaries improve education, recreation for more than 960 people thanks to donor funding from Salesian Missions</a></div>
+      <div class="np-byline">MissionNewswire — 24 Nov 2026</div>
+      <div class="np-excerpt"><!-- NO EXCERPT — to add one, replace the <p class="np-read-link"> line below with:
+     <p>First paragraph…</p><p>Second paragraph… (optional)</p> -->
+<p class="np-read-link"><a href="https://missionnewswire.org/brazil-salesian-missionaries-improve-education-recreation-for-more-than-960-people-thanks-to-donor-funding-from-salesian-missions/" target="_blank" rel="noopener">Read article</a></p></div>
+    </div>
+<!-- ══════ END ARTICLE ══════ -->
+
+<div class="np-country">Tanzania</div>
+<!-- ══════ ARTICLE: How Tanzania’s curriculum reform sets a benchmark for Africa — delete this whole block down to "END ARTICLE" to remove it ══════ -->
+<div class="np-card">
+      <div class="np-kicker">Policy, Budget &amp; Funding</div>
+            <div class="np-hed"><a href="https://dailynews.co.tz/how-tanzanias-curriculum-reform-sets-a-benchmark-for-africa/" target="_blank" rel="noopener">How Tanzania’s curriculum reform sets a benchmark for Africa</a></div>
+      <div class="np-byline">Daily News — 24 Nov 2026</div>
+      <div class="np-excerpt"><!-- NO EXCERPT — to add one, replace the <p class="np-read-link"> line below with:
+     <p>First paragraph…</p><p>Second paragraph… (optional)</p> -->
+<p class="np-read-link"><a href="https://dailynews.co.tz/how-tanzanias-curriculum-reform-sets-a-benchmark-for-africa/" target="_blank" rel="noopener">Read article</a></p></div>
+    </div>
+<!-- ══════ END ARTICLE ══════ -->
+<!-- ══════ ARTICLE: Tanzania moves to install CCTV cameras in school buses over safety concerns — delete this whole block down to "END ARTICLE" to remove it ══════ -->
+<div class="np-card">
+      <div class="np-kicker">Policy, Budget &amp; Funding</div>
+            <div class="np-hed"><a href="https://educationnews.co.ke/news/tanzania-moves-to-install-cctv-cameras-in-school-buses-over-safety-concerns" target="_blank" rel="noopener">Tanzania moves to install CCTV cameras in school buses over safety concerns</a></div>
+      <div class="np-byline">Education News — 26 Nov 2026</div>
+      <div class="np-excerpt"><p>You can also follow our social media pages on Twitter: Education News KE  and Facebook: Education News Newspaper for timely updates.</p><p>&gt;&gt;&gt; Click here to stay up-to-date with trending regional stories</p><p>&gt;&gt;&gt; Click here to read more informed opinions on the country's education landscape</p></div>
+    </div>
+<!-- ══════ END ARTICLE ══════ -->
+<!-- ══════ ARTICLE: Tanzania, Sweden agree to deepen ties in digital economy, energy and transport i — delete this whole block down to "END ARTICLE" to remove it ══════ -->
+<div class="np-card">
+      <div class="np-kicker">Technology &amp; Innovation in Education</div>
+            <div class="np-hed"><a href="https://dailynews.co.tz/tanzania-sweden-agree-to-deepen-ties-in-digital-economy-energy-and-transport-infrastructure/" target="_blank" rel="noopener">Tanzania, Sweden agree to deepen ties in digital economy, energy and transport infrastructure</a></div>
+      <div class="np-byline">Daily News — 25 Nov 2026</div>
+      <div class="np-excerpt"><!-- NO EXCERPT — to add one, replace the <p class="np-read-link"> line below with:
+     <p>First paragraph…</p><p>Second paragraph… (optional)</p> -->
+<p class="np-read-link"><a href="https://dailynews.co.tz/tanzania-sweden-agree-to-deepen-ties-in-digital-economy-energy-and-transport-infrastructure/" target="_blank" rel="noopener">Read article</a></p></div>
+    </div>
+<!-- ══════ END ARTICLE ══════ -->
+
+<div class="np-country">Burkina Faso</div>
+<!-- ══════ ARTICLE: Haïti: UNICEF Snapshot WASH Choléra, janvier-mars 2018 (updated 15/04/2018) — delete this whole block down to "END ARTICLE" to remove it ══════ -->
+<div class="np-card">
+      <div class="np-kicker">Policy, Budget &amp; Funding</div>
+            <div class="np-hed"><a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ0lweE9seG00a290T2pqVEdwcExxSnl1UnNUblJiLXdLVnY5UDl6akY2LW45SDh2M2NTaFFzRE5hT244TFpzVy03UVZ4XzhFUjhLQ3pqaDdXbjdQOTEzX01TN2xoZTA1anhGMWpBaFp3LVh1V1FHcnhNaWl3NlpDSmNRZFRiN2JTZTIwYXRYTURXVHhLVDRyd0xzNjd6Mi1kUmZoZnFJMA?oc=5" target="_blank" rel="noopener">Haïti: UNICEF Snapshot WASH Choléra, janvier-mars 2018 (updated 15/04/2018)</a></div>
+      <div class="np-byline">ReliefWeb — 17 May 2018</div>
+      <div class="np-excerpt"><!-- NO EXCERPT — to add one, replace the <p class="np-read-link"> line below with:
+     <p>First paragraph…</p><p>Second paragraph… (optional)</p> -->
+<p class="np-read-link"><a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ0lweE9seG00a290T2pqVEdwcExxSnl1UnNUblJiLXdLVnY5UDl6akY2LW45SDh2M2NTaFFzRE5hT244TFpzVy03UVZ4XzhFUjhLQ3pqaDdXbjdQOTEzX01TN2xoZTA1anhGMWpBaFp3LVh1V1FHcnhNaWl3NlpDSmNRZFRiN2JTZTIwYXRYTURXVHhLVDRyd0xzNjd6Mi1kUmZoZnFJMA?oc=5" target="_blank" rel="noopener">Read article</a></p></div>
+    </div>
+<!-- ══════ END ARTICLE ══════ -->
+<!-- ══════ ARTICLE: Tertiary Education Funding Bill proposes Sh5 billion for research among learners — delete this whole block down to "END ARTICLE" to remove it ══════ -->
+<div class="np-card">
+      <div class="np-kicker">Policy, Budget &amp; Funding</div>
+            <div class="np-hed"><a href="https://educationnews.co.ke/news/tertiary-education-funding-bill-proposes-sh5-billion-for-research-among-learners" target="_blank" rel="noopener">Tertiary Education Funding Bill proposes Sh5 billion for research among learners</a></div>
+      <div class="np-byline">Education News — 29 Nov 2026</div>
+      <div class="np-excerpt"><p>You can also follow our social media pages on Twitter: Education News KE  and Facebook: Education News Newspaper for timely updates.</p><p>&gt;&gt;&gt; Click here to stay up-to-date with trending regional stories</p><p>&gt;&gt;&gt; Click here to read more informed opinions on the country's education landscape</p></div>
+    </div>
+<!-- ══════ END ARTICLE ══════ -->
+<!-- ══════ ARTICLE: West and Central Africa — delete this whole block down to "END ARTICLE" to remove it ══════ -->
+<div class="np-card">
+      <div class="np-kicker">Teachers, Schools &amp; Continuity</div>
+            <div class="np-hed"><a href="https://www.unocha.org/west-and-central-africa" target="_blank" rel="noopener">West and Central Africa</a></div>
+      <div class="np-byline">OCHA — 31 Jul 2023</div>
+      <div class="np-excerpt"><p>The West and Central Africa region is the epicentre of a fast-growing crisis with unprecedented levels of armed violence and insecurity. Millions of people are being driven to the fringes of survival due to the confluence of conflict, deep poverty, demographic pressures, urbanization, weak governance, chronically high food insecurity and malnutrition, and the impact of climate change.</p><p>OCHA focuses on strengthening humanitarian coordination and response preparedness through its country offices and its Regional Office for West and Central Africa (ROWCA), which has been based in Dakar, Senegal, since November 2003.</p><p>To mitigate the impact of natural disasters and other emergencies, ROWCA works closely with UN Resident Coordinators, Humanitarian Country Teams, national and regional organizations, and Member States.</p></div>
+    </div>
+<!-- ══════ END ARTICLE ══════ -->
+
+<div class="np-country">Ghana</div>
+<!-- ══════ ARTICLE: Dr Bempah Tandoh questions blanket BECE ban, cites 2024 gifted education policy  — delete this whole block down to "END ARTICLE" to remove it ══════ -->
+<div class="np-card">
+      <div class="np-kicker">Policy, Budget &amp; Funding</div>
+      <div class="np-photo-slot">
+          <!-- ═══ IMAGE: replace the <svg>...</svg> below with your own artwork — e.g. <img src="your-file.png" alt="" style="width:82%;height:82%;object-fit:contain;"> — keep this outer .np-photo-slot div as-is, it provides the frame/border/texture ═══ -->
+          <svg viewBox="0 0 320 200" fill="none" stroke="#0d0d0a" stroke-linecap="round" stroke-linejoin="round">
+            <g stroke-width="1" opacity="0.45">
+              <path d="M160 20 L160 2" />
+              <path d="M160 20 L130 6" />
+              <path d="M160 20 L190 6" />
+              <path d="M160 20 L104 16" />
+              <path d="M160 20 L216 16" />
+            </g>
+            <rect x="126" y="18" width="68" height="28" stroke-width="2.2" />
+            <rect x="52" y="44" width="216" height="128" stroke-width="2.4" />
+            <path d="M76 128 H244" stroke-width="1.3" opacity="0.6" />
+            <text x="160" y="112" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="700" fill="#0d0d0a" stroke="none" text-anchor="middle" letter-spacing="2">abcdef</text>
+          </svg>
+          <!-- ═══ END IMAGE ═══ -->
+        </div>
+      <div class="np-hed"><a href="https://www.modernghana.com/dr-bempah-tandoh-questions-blanket-bece-ban-cites-2024-gifted-education-policy-newsfile/" target="_blank" rel="noopener">Dr Bempah Tandoh questions blanket BECE ban, cites 2024 gifted education policy #Newsfile</a></div>
+      <div class="np-byline">Modern Ghana — 28 Nov 2026</div>
+      <div class="np-excerpt"><!-- NO EXCERPT — to add one, replace the <p class="np-read-link"> line below with:
+     <p>First paragraph…</p><p>Second paragraph… (optional)</p> -->
+<p class="np-read-link"><a href="https://www.modernghana.com/dr-bempah-tandoh-questions-blanket-bece-ban-cites-2024-gifted-education-policy-newsfile/" target="_blank" rel="noopener">Read article</a></p></div>
+    </div>
+<!-- ══════ END ARTICLE ══════ -->
+<!-- ══════ ARTICLE: Premature BECE candidates face two-year ban from re-sitting exam — delete this whole block down to "END ARTICLE" to remove it ══════ -->
+<div class="np-card">
+      <div class="np-kicker">Learning Outcomes &amp; Assessment</div>
+            <div class="np-hed"><a href="https://gna.org.gh/2026/11/premature-bece-candidates-face-two-year-ban-from-re-sitting-exam/" target="_blank" rel="noopener">Premature BECE candidates face two-year ban from re-sitting exam</a></div>
+      <div class="np-byline">Ghana News Agency — 23 Nov 2026</div>
+      <div class="np-excerpt"><!-- NO EXCERPT — to add one, replace the <p class="np-read-link"> line below with:
+     <p>First paragraph…</p><p>Second paragraph… (optional)</p> -->
+<p class="np-read-link"><a href="https://gna.org.gh/2026/11/premature-bece-candidates-face-two-year-ban-from-re-sitting-exam/" target="_blank" rel="noopener">Read article</a></p></div>
+    </div>
+<!-- ══════ END ARTICLE ══════ -->
+<!-- ══════ ARTICLE: MTN Ghana donates 20 computers to Diaspora Girls SHS — delete this whole block down to "END ARTICLE" to remove it ══════ -->
+<div class="np-card">
+      <div class="np-kicker">Technology &amp; Innovation in Education</div>
+            <div class="np-hed"><a href="https://www.citinewsroom.com/2026/11/mtn-ghana-donates-20-computers-to-diaspora-girls-shs/" target="_blank" rel="noopener">MTN Ghana donates 20 computers to Diaspora Girls SHS</a></div>
+      <div class="np-byline">CitiNewsroom.com — 26 Nov 2026</div>
+      <div class="np-excerpt"><!-- NO EXCERPT — to add one, replace the <p class="np-read-link"> line below with:
+     <p>First paragraph…</p><p>Second paragraph… (optional)</p> -->
+<p class="np-read-link"><a href="https://www.citinewsroom.com/2026/11/mtn-ghana-donates-20-computers-to-diaspora-girls-shs/" target="_blank" rel="noopener">Read article</a></p></div>
+    </div>
+<!-- ══════ END ARTICLE ══════ -->
+
+<div class="np-country">Liberia</div>
+<!-- ══════ ARTICLE: Mercy Corps Rebrands as Prosper Global After 24 Years in Liberia — delete this whole block down to "END ARTICLE" to remove it ══════ -->
+<div class="np-card">
+      <div class="np-kicker">Education &amp; the Workforce</div>
+            <div class="np-hed"><a href="https://frontpageafricaonline.com/mercy-corps-rebrands-as-prosper-global-after-24-years-in-liberia/" target="_blank" rel="noopener">Mercy Corps Rebrands as Prosper Global After 24 Years in Liberia</a></div>
+      <div class="np-byline">Front Page Africa — 26 Nov 2026</div>
+      <div class="np-excerpt"><p>Organization Says Name Change Will Not Affect Ongoing Programs, Donor-Funded Projects or Partnerships as It Pledges Stronger Focus on African Leadership and Community-Driven Development</p><p>MONROVIA – International humanitarian and development organization Mercy Corps has officially rebranded as Prosper Global, marking a new chapter in its more than two-decade presence in Liberia while reaffirming its commitment to community-led development, economic empowerment and resilience.</p><p>The transition, announced Tuesday, November 24, in Monrovia, forms part of the organization’s global rebranding initiative aimed at strengthening its focus on locally driven solutions, African leadership and sustainable economic opportunities for vulnerable communities.</p></div>
+    </div>
+<!-- ══════ END ARTICLE ══════ -->
+<!-- ══════ ARTICLE: After Accra: Four tests that will decide what Liberia does with Africa’s new edu — delete this whole block down to "END ARTICLE" to remove it ══════ -->
+<div class="np-card">
+      <div class="np-kicker">Policy, Budget &amp; Funding</div>
+            <div class="np-hed"><a href="https://news.google.com/rss/articles/CBMigwJBVV95cUxNWEhWVkRWRjd1dEI5aHFXRmZOQWdsdE1KQ1NhRWd0VGN6MjFsUVkxbHpJVEg4TVc0T3ZHdzdfTlRaS19MeE5ldmt3NjJ2OFlRS0VlaHNLNEltTzVFbkd3cVdmaXQ5cnZYNWQtZ3N6Skc1UDhfbS1aZk1fWnFSRnhSeFR5blRMR0JpYTU5ZE9GLTdUaFl3UFl5SlpPWVZYNnlzdkdtOVJBODFkQVZDRzNNOXdtZkotcm9yQzJjRW1PTWdhdUtsUnB3TmU5WmVRZXU0TURIalRMV2RiSnFfUkZodTd3TWVmN25TaTRETU1ycVRmdFQxV3RoSm5tSjJHODN6LUYw?oc=5" target="_blank" rel="noopener">After Accra: Four tests that will decide what Liberia does with Africa’s new education evidence</a></div>
+      <div class="np-byline">liberianobserver.com — 29 Nov 2026</div>
+      <div class="np-excerpt"><!-- NO EXCERPT — to add one, replace the <p class="np-read-link"> line below with:
+     <p>First paragraph…</p><p>Second paragraph… (optional)</p> -->
+<p class="np-read-link"><a href="https://news.google.com/rss/articles/CBMigwJBVV95cUxNWEhWVkRWRjd1dEI5aHFXRmZOQWdsdE1KQ1NhRWd0VGN6MjFsUVkxbHpJVEg4TVc0T3ZHdzdfTlRaS19MeE5ldmt3NjJ2OFlRS0VlaHNLNEltTzVFbkd3cVdmaXQ5cnZYNWQtZ3N6Skc1UDhfbS1aZk1fWnFSRnhSeFR5blRMR0JpYTU5ZE9GLTdUaFl3UFl5SlpPWVZYNnlzdkdtOVJBODFkQVZDRzNNOXdtZkotcm9yQzJjRW1PTWdhdUtsUnB3TmU5WmVRZXU0TURIalRMV2RiSnFfUkZodTd3TWVmN25TaTRETU1ycVRmdFQxV3RoSm5tSjJHODN6LUYw?oc=5" target="_blank" rel="noopener">Read article</a></p></div>
+    </div>
+<!-- ══════ END ARTICLE ══════ -->
+<!-- ══════ ARTICLE: Foundation commits $135m to African healthcare — delete this whole block down to "END ARTICLE" to remove it ══════ -->
+<div class="np-card">
+      <div class="np-kicker">Policy, Budget &amp; Funding</div>
+            <div class="np-hed"><a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxOWXZWRFdfdkdHWGo0c214Z0w3UmF0cU40dFkwS2ZZVEp1MHJMZkJ2UzZYQ3FLMmVjQmZGekJGRnJER0g1ZHhjOTJvZWRLZEZVd25CUDRJcEJ1N01UVnBEWVhQRzZPM1VDR0NIemRaMFVLbldwb2JHZjJ5S19JR3FmYnZFMkhXSzhTa3VLS0IzTzZUaC1FbWMw?oc=5" target="_blank" rel="noopener">Foundation commits $135m to African healthcare</a></div>
+      <div class="np-byline">Galaxy Television — 27 Nov 2026</div>
+      <div class="np-excerpt"><!-- NO EXCERPT — to add one, replace the <p class="np-read-link"> line below with:
+     <p>First paragraph…</p><p>Second paragraph… (optional)</p> -->
+<p class="np-read-link"><a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxOWXZWRFdfdkdHWGo0c214Z0w3UmF0cU40dFkwS2ZZVEp1MHJMZkJ2UzZYQ3FLMmVjQmZGekJGRnJER0g1ZHhjOTJvZWRLZEZVd25CUDRJcEJ1N01UVnBEWVhQRzZPM1VDR0NIemRaMFVLbldwb2JHZjJ5S19JR3FmYnZFMkhXSzhTa3VLS0IzTzZUaC1FbWMw?oc=5" target="_blank" rel="noopener">Read article</a></p></div>
+    </div>
+<!-- ══════ END ARTICLE ══════ -->
+
+    </div>
+  </div>
+
+  <div class="np-footer">
+    <strong>Education News Roundup</strong><br>
+    Monday 30 November 2026 &nbsp;·&nbsp; Mon, 30 Nov 2026 09:32 UTC<br>
+    Articles sourced from Google News RSS · Top 3 per country ranked by estimated reach<br>
+    Excerpts reproduced verbatim from publisher pages where accessible<br><br>
+    This roundup is produced automatically through a news scraper. Kindly click each article
+    title to read the full piece on the original publisher's site. Content has not always been
+    editorially reviewed.<br><br>
+    Tags applied where terms appear in article titles or extracted text:
+    <strong class="np-tag-legend">Youth · Women · Disabilities · Refugees · IW</strong>
+  </div>
+</div>
+
+</body>
+</html>
